@@ -187,11 +187,17 @@ La build `1.0.0 (4)` fue rechazada por App Review bajo Guideline 4.2. El dashboa
 
 ## Estado actual del proceso
 
-El proyecto se encuentra en una etapa de MVP funcional local con calendario mensual, fotos locales, administración de recordatorios y soporte para vacunas u otros cuidados. La build `1.0.0 (4)` fue rechazada por App Review bajo Guideline 4.2. El dashboard preventivo y el calendario interactivo ya están implementados; sus tarjetas se adaptan al ancho disponible con hasta dos mascotas y usan scroll horizontal con más de dos. La build iOS `1.0.0 (8)` incluye este cambio y se subió a App Store Connect el 1 de octubre de 2026; Apple está procesándola. El siguiente paso es instalarla desde TestFlight y validar el layout con una, dos y tres mascotas.
+El proyecto se encuentra en una etapa de MVP funcional local con calendario mensual, fotos locales, administración de recordatorios y soporte para vacunas u otros cuidados. La build `1.0.0 (4)` fue rechazada por App Review bajo Guideline 4.2. El dashboard preventivo y el calendario interactivo ya están implementados; sus tarjetas se adaptan al ancho disponible con hasta dos mascotas y usan scroll horizontal con más de dos. La build iOS `1.0.0 (8)` incluye este cambio y se subió a App Store Connect el 1 de octubre de 2026. El icono oficial quedó normalizado como PNG RGB opaco de 1024 × 1024 y sigue configurado como fuente única para iOS. El siguiente paso es generar una nueva build de producción para incorporar el asset normalizado y validarla en TestFlight.
 
 ## Registro de evolución
 
 Este registro sirve como historial formal del progreso del proyecto. Cada actualización debe documentar la fecha, el bloque completado, la validación asociada y el siguiente paso pendiente.
+
+### 2026-12-08
+
+- [x] Se normalizó `paw-reminder-icon.png` al tamaño canónico de App Store de 1024 × 1024, conservando el formato PNG RGB opaco.
+- [x] Validado: `file`, `sips` y `npx expo config --type public --json` confirman que el recurso es cuadrado, no contiene canal alfa y continúa configurado como `expo.icon`.
+- [ ] Siguiente paso pendiente: generar una nueva build iOS de producción y comprobar el icono publicado en TestFlight.
 
 ### 2026-10-01
 
